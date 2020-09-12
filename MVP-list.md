@@ -1,7 +1,5 @@
 # MVP List
 
-***
-
 Shack is a clone of the messaging service Slack. With Shack, users can communicate through direct messages and team group chats. 
 
 ## 1. New account creation, login, and guest/demo login (09/19/2020, 2 days)
