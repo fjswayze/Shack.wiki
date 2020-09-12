@@ -6,4 +6,4 @@ Welcome to the Shack wiki!
 ***
 
 * [MVP list ](https://github.com/fjswayze/Shack/wiki/MVP-list)
-* [Schema]  (https://github.com/fjswayze/Shack/wiki/schema)
+* [Schema](https://github.com/fjswayze/Shack/wiki/Schema)  
