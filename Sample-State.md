@@ -1,4 +1,5 @@
- {
+ ```
+{
    entities: {
      messages: {
        1: {
@@ -64,3 +65,4 @@
    session: { currentUserId: 11 }
  }
 
+```
