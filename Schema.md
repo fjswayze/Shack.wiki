@@ -11,7 +11,7 @@
 | `session_token `  | string    | not null, indexed, unique |
 | `channels`        | integer   | not null, indexed         |
 | `direct messages` | integer   | not null, indexed         |
-| `profile picture` | integer   | not null                  |
+| `profile_picture_id` | integer   | not null                  |
 | `status`          | string    |                           |
 | `title`           | string    |                           |
 | `created_at`      | datetime  | not null                  |
@@ -27,7 +27,7 @@
 |-------------------|-----------|--------------------------------|
 | id                | string    | not null                       |
 | user_id           | string    | not null, foreign key, indexed |
-| parent_message_id | integer   | not null, foreign key, indexed |
+| parent_message_id | integer   | foreign key, indexed |
 | body              | string    | not null                       |
 | created_at        | datetime  | not null                       |
 | updated_at        | datetime  | not null                       |
@@ -47,7 +47,7 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-## `direct message`
+## `direct_messages`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -70,7 +70,7 @@
 * index on `message_id`
 * index on `author_id`
 
-## `profile pictures`
+## `profile_pictures`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -80,7 +80,7 @@
 
 * `user_id` references `users`
 
-## `reaction pictures`
+## `reaction_pictures`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
