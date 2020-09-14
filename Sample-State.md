@@ -1,4 +1,3 @@
-```
 `{`
   `entities: {`
     `messages: {`
@@ -65,4 +64,3 @@
   `session: { currentUserId: 11 }`
 `}`
 
-```
