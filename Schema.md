@@ -60,6 +60,7 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
+## `profile_pictures`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
