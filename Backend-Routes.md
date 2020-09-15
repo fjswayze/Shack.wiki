@@ -3,7 +3,7 @@
 * `GET /` `StaticPagesController#root`
 
 ## API Endpoints
-### users
+### `users`
 * `GET /api/users/:id` 
     * returns info for the specified user. 
     * Info includes profile picture, display name, local time, status (optional), What I do (optional), Skype (optional), and phone number (optional)
