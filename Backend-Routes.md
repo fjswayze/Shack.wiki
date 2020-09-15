@@ -5,7 +5,7 @@
 ## users
 * `GET /api/users/:id` 
     * returns info for the specified user. 
-    * Info includes profile picture, display name, local time, status (optional), What I do (optional), skype (optional), and phone number (optional). 
+    * Info includes profile picture, display name, local time, status (optional), What I do (optional), Skype (optional), and phone number (optional). 
 * `PATCH /api/users/` 
     * edit profile
 * `POST /api/users/` 
@@ -32,8 +32,10 @@
 
 
 ## direct_messages 
+* `GET /api/direct_messages/` 
+    * return the users direct messages
 * `GET /api/direct_messages/:id/messages` 
-    * returns the messages for the specified channel 
+    * returns the messages for the specified conversation 
     * messages are displayed with a timestamp and their sender's name + profile picture
 * `POST /api/direct_messages/:id/messages/` 
     * create a message in a direct_message conversation 
