@@ -28,7 +28,7 @@
 | id                | string    | not null                       |
 | user_id           | string    | not null, foreign key, indexed |
 | messageable_id    | integer   | not null, foreign key, indexed |
-| messageable_type  | integer   | not null, foreign key, indexed |
+| messageable_type  | string   | not null, foreign key, indexed |
 | parent_message_id | integer   | foreign key, indexed           |
 | body              | string    | not null                       |
 | created_at        | datetime  | not null                       |
