@@ -1,8 +1,9 @@
-# HTML
+# Backend Routes
+## HTML
 * `GET /` `StaticPagesController#root`
 
-# API Endpoints
-## users
+## API Endpoints
+### users
 * `GET /api/users/:id` 
     * returns info for the specified user. 
     * Info includes profile picture, display name, local time, status (optional), What I do (optional), Skype (optional), and phone number (optional)
@@ -13,9 +14,9 @@
 * `DELETE /api/users/` 
     * delete profile 
  
-## messages
+### `messages`
 
-## channels
+### `channels`
 * `GET /api/channels/:id/messages` 
     * returns the messages for the specified channel 
     * messages are displayed with a timestamp and their sender's name + profile picture 
@@ -34,7 +35,7 @@
     * edit a channel 
 
 
-## direct_messages 
+### `direct_messages` 
 * `GET /api/direct_messages/` 
     * return the users direct messages
 * `GET /api/direct_messages/:id/messages` 
