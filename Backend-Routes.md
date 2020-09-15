@@ -3,10 +3,15 @@
 
 # API Endpoints
 ## users
-* `GET /api/users/:id` returns info for the specified user. Info includes profile picture, display name, local time, status (optional), What I do (optional), skype (optional), and phone number (optional). 
-* `PATCH /api/users/` edit
-* `POST /api/users/` sign up 
-* `DELETE /api/users/` delete profile 
+* `GET /api/users/:id` 
+    * returns info for the specified user. 
+    * Info includes profile picture, display name, local time, status (optional), What I do (optional), skype (optional), and phone number (optional). 
+* `PATCH /api/users/` 
+    * edit profile
+* `POST /api/users/` 
+    * sign up 
+* `DELETE /api/users/` 
+    * delete profile 
  
 ## messages
 
