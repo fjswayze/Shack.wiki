@@ -9,8 +9,6 @@
 | `email  `         | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token `  | string    | not null, indexed, unique |
-| `channels`        | integer   | not null, indexed         |
-| `direct messages` | integer   | not null, indexed         |
 | `profile_picture_id` | integer   | not null                  |
 | `status`          | string    |                           |
 | `title`           | string    |                           |
@@ -26,7 +24,7 @@
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
 | id                | string    | not null                       |
-| user_id           | string    | not null, foreign key, indexed |
+| user_id           | integer    | not null, foreign key, indexed |
 | messageable_id    | integer   | not null, foreign key, indexed |
 | messageable_type  | string   | not null, foreign key, indexed |
 | parent_message_id | integer   | foreign key, indexed           |
@@ -47,6 +45,19 @@
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
 | description | string    |                       |
+| private     | boolean   |                       |
+| admin_id    | integer   |                       |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+## `memberships`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id        | integer    | not null, foreign key, indexed        |
+| memberable_id | integer    |   not null, foreign key, indexed |
+| memberable_type | string   | not null, foreign key, indexed |
 | private     | boolean   |                       |
 | admin_id    | integer   |                       |
 | created_at  | datetime  | not null              |
