@@ -40,6 +40,9 @@
 * `GET /api/direct_messages/:id/messages` 
     * returns the messages for the specified conversation 
     * messages are displayed with a timestamp and their sender's name + profile picture
+* `GET /api/direct_messages/:id/users` 
+    * returns the users who belong to this direct_message conversation  
+    * Users are displayed with their name + profile picture 
 * `POST /api/direct_messages/:id/messages/` 
     * create a message in a direct_message conversation 
 * `PATCH /api/direct_messages/:id/messages/`
