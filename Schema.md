@@ -27,7 +27,9 @@
 |-------------------|-----------|--------------------------------|
 | id                | string    | not null                       |
 | user_id           | string    | not null, foreign key, indexed |
-| parent_message_id | integer   | foreign key, indexed |
+| messageable_id    | integer   | not null, foreign key, indexed |
+| messageable_type  | integer   | not null, foreign key, indexed |
+| parent_message_id | integer   | foreign key, indexed           |
 | body              | string    | not null                       |
 | created_at        | datetime  | not null                       |
 | updated_at        | datetime  | not null                       |
@@ -36,6 +38,7 @@
 * index on `parent_message_id`
 * `author_id` references `users`
 * `parent_message_id` references `messages`
+* `[:messageable_id, :messageable_type], unique: true` polymorphically references either channels or direct_messages
 
 ## `channels`
 
@@ -44,6 +47,8 @@
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
 | description | string    |                       |
+| private     | boolean   |                       |
+| admin_id    | integer   |                       |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -55,22 +60,6 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-## `reactions`
-
-
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| message_id  | integer   | not null, indexed, foreign key |
-| author_id   | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
-
-* `author_id` references `users`
-* index on `message_id`
-* index on `author_id`
-
-## `profile_pictures`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -80,13 +69,4 @@
 
 * `user_id` references `users`
 
-## `reaction_pictures`
-
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| url         | string    | not null                       |
-| reaction_id | integer   | not null, indexed, foreign key |
-
-* `reaction_id` references `reactions`
 
