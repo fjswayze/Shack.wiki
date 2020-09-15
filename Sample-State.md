@@ -4,10 +4,10 @@
      messages: {
        1: {
          id: 1,
-         body: "Found a great shack in Norway!",
-         channelId: 5,
-         directMessageId: [],
          userId: 11,
+         body: "Found a great shack in Norway!",
+         messageableId: 5,
+         messageableType: "channel",
          parentMessageId: []
        }
      },
@@ -16,7 +16,6 @@
          id: 11,
          username: "Francis Swayze",
          email: "iloveshacks@gmail.com",
-         channels: [5, 10, 13],  
          status: "",
          title: "",    `
        }
@@ -25,7 +24,9 @@
        5: {
          id: 5,
          name: "Norwegian Shacks",
-         description: "a channel for discussing the best shacks in Norway"
+         description: "a channel for discussing the best shacks in Norway",
+         private: true,
+         adminId: 11
        }
      },
      directMessages: {
