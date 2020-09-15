@@ -29,6 +29,14 @@
          adminId: 11
        }
      },
+     memberships: {
+       1: {
+         id: 1,
+         userId: 11,
+         memberable_id: 5,
+         memberable_type: "channel"
+       }
+     },
      directMessages: {
        10: {
          id: 10
