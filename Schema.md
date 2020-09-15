@@ -58,10 +58,12 @@
 | user_id        | integer    | not null, foreign key, indexed        |
 | memberable_id | integer    |   not null, foreign key, indexed |
 | memberable_type | string   | not null, foreign key, indexed |
-| private     | boolean   |                       |
-| admin_id    | integer   |                       |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
+* `user_id` references `users`
+* `[:memberable_id, :memberable_type], unique: true` polymorphically references either channels or direct_messages
+
 
 ## `direct_messages`
 
