@@ -33,25 +33,11 @@
          id: 10
        }
      },
-     reactions: {
-       44: {
-         id: 44,
-         message_id: 1,
-         author_id: 12
-       }
-     },
      profilePictures: {
        46: {
          id: 46,
          url: "insert url here",
          user_id: 11
-       }
-     }
-     reactionPictures: {
-       14: {
-         id: 14, 
-         url: "insert url here",
-         reaction_id: 44
        }
      }
    },
