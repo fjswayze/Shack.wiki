@@ -36,6 +36,6 @@ The following Routes render components between `NavBar` and `Footer`:
       * `MessageForm` 
       * `MembersModal`
    * `Sidebar` 
-         * (Same as the sidebar in `/users/:userId/channel/:channelId`)
+      * (Same as the sidebar in `/users/:userId/channel/:channelId`)
 
  
