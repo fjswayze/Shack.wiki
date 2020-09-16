@@ -24,11 +24,11 @@ The following Routes render components between `NavBar` and `Footer`:
          * `MembersModalSearch`
          * `MembersModalForm`
    * `Sidebar` 
-         * `NewMessageForm`
-         * `ChannelForm` 
-         * `ChannelsIndex`
-         * `DirectMessagesIndex`
-         * `DirectMessagesForm`
+      * `NewMessageForm`
+      * `ChannelForm` 
+      * `ChannelsIndex`
+      * `DirectMessagesIndex`
+      * `DirectMessagesForm`
 * `/users/:userId/direct_message/:direct_messageID`
    * `DirectMessageComponent`
       * `MessagesIndex`
