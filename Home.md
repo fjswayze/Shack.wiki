@@ -9,3 +9,4 @@ Welcome to the Shack wiki!
 * [Schema](https://github.com/fjswayze/Shack/wiki/Schema)
 * [Sample State](https://github.com/fjswayze/Shack/wiki/Sample-State)
 * [Backend-Routes](https://github.com/fjswayze/Shack/wiki/Backend-Routes)
+* [Frontend-Routes](https://github.com/fjswayze/Shack/wiki/Frontend-Routes)
