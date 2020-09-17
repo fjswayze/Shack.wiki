@@ -52,5 +52,15 @@
     * returns direct message conversation
 * `POST /api/direct_messages/` 
     * create a direct_message conversation 
-* `PATCH /api/direct_messages/:id/` 
-    * edit a direct message conversation by adding participants 
+
+### `memberships`
+* `POST /api/direct_messages/:id/memberships` 
+    * add a user to a direct message convo
+* `Delete /api/direct_messages/:id/memberships` 
+    * remove a user to a direct message convo 
+* `POST /api/channels/:id/memberships` 
+    * add a user to a channel  
+* `Delete /api/channels/:id/memberships` 
+    * remove a user from a channel 
+ 
+
