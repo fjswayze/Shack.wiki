@@ -8,7 +8,7 @@
          body: "Found a great shack in Norway!",
          messageableId: 5,
          messageableType: "channel",
-         parentMessageId: []
+         parentMessageId: ''
        }
      },
      users: {
@@ -17,7 +17,10 @@
          username: "Francis Swayze",
          email: "iloveshacks@gmail.com",
          status: "",
-         title: "",    `
+         title: "", 
+         channels: [5],
+         direct_messages: [10]
+         profile_picture: 46   `
        }
      },
      channels: {
@@ -26,20 +29,16 @@
          name: "Norwegian Shacks",
          description: "a channel for discussing the best shacks in Norway",
          private: true,
+         users: [11, 13],
+         messages: [1, 3, 5],
          adminId: 11
-       }
-     },
-     memberships: {
-       1: {
-         id: 1,
-         userId: 11,
-         memberable_id: 5,
-         memberable_type: "channel"
        }
      },
      directMessages: {
        10: {
          id: 10
+         users: [3, 13],
+         messages: [1, 3, 5],
        }
      },
      profilePictures: {
