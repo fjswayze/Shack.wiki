@@ -15,30 +15,32 @@ The following Routes render components between `NavBar` and `Footer`:
    * `SessionForm`
 * `/signup`
    * `SessionForm`
-* `channel/:channelId`
-   * `ChannelComponent`
-      * `MessagesIndex`
-         * `MessagesIndexItem`
-      * `MessageForm` 
-      * `MembersModal`
-         * `MembersModalIndex`
-         * `MembersModalSearch`
-         * `MembersModalForm`
+
+* `/user`
    * `AppNavBar`
-   
+      * ChannelBrowser 
+      * CurrentUserModal
    * `Sidebar` 
-      * `NewMessageForm`
       * `ChannelForm` 
       * `ChannelsIndex`
       * `DirectMessagesIndex`
-      * `DirectMessagesForm`
-* `/direct_message/:direct_messageID`
-   * `DirectMessageComponent`
-      * `MessagesIndex`
-         * `MessagesIndexItem`
-      * `MessageForm` 
-      * `MembersModal`
-   * `Sidebar` 
-      * (Same as the sidebar in `/users/:userId/channel/:channelId`)
+   * `channel/:channelId`
+      * `ChannelComponent`
+         * `Details`
+         * `MessagesIndex`
+            * `MessagesIndexItem`
+         * `MessageForm` 
+         * `MembersModal`
+            * `MembersModalIndex`
+            * `MembersModalSearch`
+            * `MembersModalForm`
+   * `/direct_message/:direct_messageID`
+      * `DirectMessageComponent`
+         * `Details`
+         * `MessagesIndex`
+            * `MessagesIndexItem`
+         * `MessageForm` 
+         * `MembersModal`
+  
 
  
