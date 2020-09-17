@@ -29,6 +29,8 @@
     * create a message in a direct_message conversation 
 * `PATCH /api/messages/:id`
     * edit message 
+* `DELETE /api/messages/:id`
+    * edit message 
 
 ### `channels`
 * `GET /api/channels/` 
@@ -52,6 +54,8 @@
     * returns direct message conversation
 * `POST /api/direct_messages/` 
     * create a direct_message conversation 
+* `DELETE /api/direct_messages/` 
+    * deletes a direct_message conversation 
 
 ### `memberships`
 * `POST /api/direct_messages/:id/memberships` 
