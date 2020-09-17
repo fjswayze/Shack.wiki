@@ -2,19 +2,20 @@
 Shack's components have the following structure:
 * `Root`
   * `App` 
-     * `NavBar`
      * (main component goes here)
-     * `Footer` 
+ 
 
 The following Routes render components between `NavBar` and `Footer`:
 
 * `/`
   * `Splash`
+      * NavBar
+      * Footer 
 * `/login`
    * `SessionForm`
 * `/signup`
    * `SessionForm`
-* `/users/:userId/channel/:channelId`
+* `channel/:channelId`
    * `ChannelComponent`
       * `MessagesIndex`
          * `MessagesIndexItem`
@@ -23,13 +24,15 @@ The following Routes render components between `NavBar` and `Footer`:
          * `MembersModalIndex`
          * `MembersModalSearch`
          * `MembersModalForm`
+   * `AppNavBar`
+   
    * `Sidebar` 
       * `NewMessageForm`
       * `ChannelForm` 
       * `ChannelsIndex`
       * `DirectMessagesIndex`
       * `DirectMessagesForm`
-* `/users/:userId/direct_message/:direct_messageID`
+* `/direct_message/:direct_messageID`
    * `DirectMessageComponent`
       * `MessagesIndex`
          * `MessagesIndexItem`
