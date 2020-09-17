@@ -8,7 +8,8 @@
          body: "Found a great shack in Norway!",
          messageableId: 5,
          messageableType: "channel",
-         parentMessageId: ''
+         parentMessageId: '',
+         created_at: (insert timestamp)
        }
      },
      users: {
@@ -18,8 +19,8 @@
          email: "iloveshacks@gmail.com",
          status: "",
          title: "", 
-         channels: [5],
-         direct_messages: [10]
+         channelIds: [5],
+         direct_message_convoIds: [10]
          profile_picture: 46   `
        }
      },
@@ -29,8 +30,8 @@
          name: "Norwegian Shacks",
          description: "a channel for discussing the best shacks in Norway",
          private: true,
-         users: [11, 13],
-         messages: [1, 3, 5],
+         userIds: [11, 13],
+         messageIds: [1, 3, 5],
          adminId: 11
        }
      },
