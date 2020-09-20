@@ -16,9 +16,11 @@ Shack is a clone of the messaging service Slack. With Shack, users can communica
 * Logged in users can send messages 
 * Logged in users can see previously sent and received messages 
 * Logged in users can edit previously sent messages 
+* Logged in users can delete messages
 * Messages should be displayed with the messenger's name and profile picture
 ## 6. Direct Message (09/29/2020, 2 days)
-* Users can send each other direct messages
+* Users can create new direct message conversations
+* Users can delete direct message conversations
 * Logged in users have a side bar with their recent direct messages . From this sidebar, users can look through all of their direct messages and compose a new direct message. 
 * Users can edit their messages. 
 ## 7. Teams or multi-person DM (10/01/2020, 1.5 days)
